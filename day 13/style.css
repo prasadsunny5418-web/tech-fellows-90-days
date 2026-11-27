@@ -1,0 +1,19 @@
+.card {
+  /* mistake 1: width needs a unit */
+  width: 300px;
+
+  /* mistake 2: padding accepts maximum 4 values */
+  padding: 10px 20px 30px 40px;
+
+  /* mistake 3: center is not a valid margin value */
+  margin: 0 auto;
+
+  /* mistake 4: border syntax has invalid extra value */
+  border: 2px solid red;
+
+  /* mistake 5: border-radius needs a unit */
+  border-radius: 10px;
+
+  /* mistake 6: correct value is border-box */
+  box-sizing: border-box;
+}
