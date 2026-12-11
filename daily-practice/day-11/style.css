@@ -1,0 +1,27 @@
+
+/* Mistake 1: highlight was missing the class selector dot.
+   Correct: .highlight */
+.highlight {
+    /* Mistake 2: #ffff0 is an invalid/incomplete HEX color.
+       Correct: #ffff00 */
+    background-color: #ffff00;
+
+    /* Mistake 3: colour is not a valid CSS property.
+       Correct: color */
+    color: darkblue;
+
+    /* Mistake 4: Missing semicolon after color declaration.
+       Corrected above with color: darkblue; */
+    font-size: 20px;
+}
+
+#title {
+    /* Mistake 5: rgb(300, 0, 0) has an invalid red value.
+       RGB values should be between 0 and 255.
+       Correct: rgb(255, 0, 0) */
+    color: rgb(255, 0, 0);
+
+    /* Mistake 6: centre is not a valid CSS value.
+       Correct: center */
+    text-align: center;
+}
