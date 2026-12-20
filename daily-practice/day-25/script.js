@@ -262,7 +262,7 @@
 
 
 // ======================================
-// TASK 7: To-do app with state, save, render
+// Task 7 completed: Todo add, delete, toggle and filters.
 // ======================================
 {
   // Prediction:
