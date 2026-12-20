@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 25 - Web Storage and Forms</title>
+  <script src="script.js" defer></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 850px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #f5f5f5;
+      color: #222;
+    }
+
+    section {
+      background: white;
+      padding: 16px;
+      margin: 18px 0;
+      border-radius: 8px;
+    }
+
+    input, select, button {
+      margin: 5px;
+      padding: 8px;
+    }
+
+    .dark {
+      background: #222;
+      color: white;
+    }
+
+    .dark section {
+      background: #333;
+      color: white;
+    }
+
+    .done {
+      text-decoration: line-through;
+      opacity: 0.6;
+    }
+
+    li {
+      margin: 8px 0;
+    }
+
+    .error {
+      color: red;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Day 25 - Web Storage, Errors, Dates, Timers and Forms</h1>
+
+  <section>
+    <h2>Task 1: Welcome</h2>
+    <p id="welcome"></p>
+    <button id="forgetBtn">Forget me</button>
+  </section>
+
+  <section>
+    <h2>Task 5: Counters</h2>
+    <p>Clicks saved: <span id="clickCount">0</span></p>
+    <button id="clickBtn">Click me</button>
+    <button id="resetClickBtn">Reset clicks</button>
+
+    <p>Visits this session: <span id="sessionCount">0</span></p>
+  </section>
+
+  <section>
+    <h2>Task 6: Theme</h2>
+    <button id="themeBtn">Toggle theme</button>
+  </section>
+
+  <section>
+    <h2>Task 7: To-do App</h2>
+    <form id="todoForm">
+      <input id="todoInput" type="text" placeholder="Enter a task">
+      <button type="submit">Add Todo</button>
+    </form>
+
+    <p id="itemsLeft">0 items left</p>
+
+    <button class="filterBtn" data-filter="all">All</button>
+    <button class="filterBtn" data-filter="active">Active</button>
+    <button class="filterBtn" data-filter="done">Done</button>
+    <button id="clearCompletedBtn">Clear completed</button>
+
+    <ul id="todoList"></ul>
+  </section>
+
+  <section>
+    <h2>Task 8: Dates</h2>
+    <p id="dateOutput"></p>
+
+    <label for="birthday">Enter your birthday:</label>
+    <input type="date" id="birthday">
+    <button id="ageBtn">Calculate age</button>
+    <p id="ageOutput"></p>
+  </section>
+
+  <section>
+    <h2>Task 9: Timers</h2>
+    <h3 id="clock">00:00:00</h3>
+
+    <button id="copyBtn">Copy current time</button>
+    <p id="copyMessage"></p>
+
+    <h3>Countdown: <span id="countdown">10</span></h3>
+    <button id="startBtn">Start</button>
+    <button id="stopBtn">Stop</button>
+  </section>
+
+  <section>
+    <h2>Task 10: FormData and Task 11: Validation</h2>
+
+    <form id="studentForm">
+      <label>Name:</label>
+      <input type="text" name="name" required>
+
+      <br>
+
+      <label>Email:</label>
+      <input type="email" name="email" required>
+
+      <br>
+
+      <p>Gender:</p>
+      <label><input type="radio" name="gender" value="Male" required> Male</label>
+      <label><input type="radio" name="gender" value="Female"> Female</label>
+      <label><input type="radio" name="gender" value="Other"> Other</label>
+
+      <p>Skills:</p>
+      <label><input type="checkbox" name="skills" value="HTML"> HTML</label>
+      <label><input type="checkbox" name="skills" value="CSS"> CSS</label>
+      <label><input type="checkbox" name="skills" value="JavaScript"> JavaScript</label>
+
+      <br>
+
+      <label>Course:</label>
+      <select name="course" required>
+        <option value="">Select course</option>
+        <option value="BCA">BCA</option>
+        <option value="MCA">MCA</option>
+        <option value="BTech">BTech</option>
+      </select>
+
+      <br>
+
+      <label>Password:</label>
+      <input
+        type="password"
+        id="password"
+        name="password"
+        required
+        minlength="8"
+      >
+      <p id="passwordError" class="error"></p>
+
+      <br>
+      <button type="submit">Submit Form</button>
+    </form>
+
+    <h3>Form Summary</h3>
+    <pre id="formSummary"></pre>
+
+    <h3>Saved Submissions</h3>
+    <ul id="savedSubmissions"></ul>
+  </section>
+</body>
+</html>
