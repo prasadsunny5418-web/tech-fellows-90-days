@@ -1,0 +1,85 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  line-height: 1.6;
+}
+
+section {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+button {
+  padding: 7px 12px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+input, textarea {
+  padding: 8px;
+  margin: 5px;
+}
+
+.highlight {
+  background-color: yellow;
+}
+
+.big {
+  font-size: 24px;
+}
+
+.hidden {
+  display: none;
+}
+
+.dark-mode {
+  background-color: #222;
+  color: white;
+}
+
+.dark-mode section {
+  border-color: #777;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.warning {
+  color: red;
+  font-weight: bold;
+}
+
+#colorBox, #hoverBox {
+  background-color: lightgray;
+  padding: 15px;
+  margin: 10px 0;
+}
+
+#parentBox {
+  background-color: lightblue;
+  padding: 20px;
+  margin-top: 10px;
+}
+
+#childBox {
+  background-color: lightgreen;
+  padding: 15px;
+  margin-top: 10px;
+}
+
+.product-card {
+  border: 1px solid gray;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+}
+
+.seen {
+  color: green;
+  font-weight: bold;
+}
